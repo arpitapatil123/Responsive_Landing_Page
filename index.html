@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechNova Solutions</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    z-index:1000;
+    transition:0.4s;
+}
+
+nav.scrolled{
+    background:linear-gradient(90deg,#0f172a,#2563eb);
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:25px;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    background:white;
+    color:#2563eb;
+}
+
+/* HERO SECTION */
+.hero{
+    height:100vh;
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb,
+        #38bdf8
+    );
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    text-decoration:none;
+    color:white;
+    border-radius:30px;
+    font-weight:bold;
+    background:linear-gradient(45deg,#ff6b6b,#ff8e53);
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* SECTIONS */
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#1e293b;
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* ABOUT */
+.about{
+    text-align:center;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+/* WHY CHOOSE US */
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.feature-box{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    color:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    padding:15px;
+}
+
+.nav-links{
+    margin-top:10px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.nav-links li{
+    margin:8px;
+}
+
+.hero-content h1{
+    font-size:38px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav id="navbar">
+    <div class="logo">TechNova</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Transforming Ideas Into Digital Solutions</h1>
+        <p>
+            We build innovative websites, mobile applications,
+            and modern digital products that help businesses grow.
+        </p>
+        <a href="#services" class="btn">Explore Services</a>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern and responsive websites for businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mobile Apps</h3>
+            <p>Android and iOS applications with great UX.</p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Creative and user-friendly interface designs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud Solutions</h3>
+            <p>Secure and scalable cloud infrastructure.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about">
+        TechNova Solutions is a technology company dedicated to
+        delivering innovative software solutions. We specialize
+        in web development, mobile applications, UI/UX design,
+        and cloud technologies to help businesses succeed in
+        the digital world.
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Why Choose Us</h2>
+
+    <div class="features">
+        <div class="feature-box">✓ Experienced Team</div>
+        <div class="feature-box">✓ Modern Technologies</div>
+        <div class="feature-box">✓ Fast Delivery</div>
+        <div class="feature-box">✓ 24/7 Support</div>
+        <div class="feature-box">✓ Secure Solutions</div>
+        <div class="feature-box">✓ Customer Satisfaction</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="contact">
+        <h3>TechNova Solutions</h3>
+        <br>
+        <p>Email: info@technova.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Mumbai, India</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 TechNova Solutions. All Rights Reserved.</p>
+</footer>
+
+<script>
+window.addEventListener("scroll", function(){
+    let navbar = document.getElementById("navbar");
+
+    if(window.scrollY > 50){
+        navbar.classList.add("scrolled");
+    }
+    else{
+        navbar.classList.remove("scrolled");
+    }
+});
+</script>
+
+</body>
+</html>
